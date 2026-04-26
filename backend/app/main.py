@@ -23,7 +23,7 @@ app = FastAPI(
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["https://fluid-flow-backend-production-be48.up.railway.app/"],
+    allow_origins=["https://fluid-flow-hgewvu65t-ismail-s-projects-e24048a2.vercel.app"],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
