@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+
+# Build and runtime artifacts
+backend/artifacts/models/*.joblib
+backend/artifacts/models/*.json
+backend/artifacts/reports/*.csv
+backend/artifacts/figures/*.png
+
+# Environment files
+.env
+frontend/.env
+backend/.env
